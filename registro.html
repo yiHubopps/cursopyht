@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro - Aprende Python</title>
+  <link rel="stylesheet" href="estilo.css">
+  <link rel="icon" href="phytonIcon.png">
+
+</head>
+<body>
+  <!-- El encabezasdo de opciones -->
+  <header>
+    <h1>Aprende Python</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="cursos.html">Cursos</a></li>
+        <li><a href="registro.html" class="activo">Registro</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- formulario del registro -->
+  <section class="registro">
+    <h2>Regístrate en la plataforma</h2>
+    <p>Completa el formulario para inscribirte en los cursos de Python.</p>
+
+    <form class="form-registro" action="#" method="post">
+      <label for="nombre">Nombre completo:</label>
+      <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required>
+
+      <label for="correo">Correo electrónico:</label>
+      <input type="email" id="correo" name="correo" placeholder="Ej. juan@email.com" required>
+
+      <label for="curso">Selecciona tu curso:</label>
+      <select id="curso" name="curso" required>
+        <option value="">-- Selecciona un curso --</option>
+        <option value="basico">Python Básico</option>
+        <option value="intermedio">Python Intermedio</option>
+        <option value="avanzado">Python Avanzado</option>
+      </select>
+
+      <label for="comentarios">Comentarios o motivación:</label>
+      <textarea id="comentarios" name="comentarios" rows="4" placeholder="¿Por qué quieres aprender Python?"></textarea>
+
+      <button type="submit" class="btn">Enviar registro</button>
+    </form>
+  </section>
+
+  <!-- pie de pagina, no tendra nada x ahora -->
+  <footer>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - Aprende Python</title>
+  <link rel="stylesheet" href="estilo.css">
+  <link rel="icon" href="phytonIcon.png">
+
+</head>
+<body>
+  <!-- Encabezado de opciones o cinta de opciones -->
+  <header>
+    <h1>Aprende Python</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="cursos.html">Cursos</a></li>
+        <li><a href="registro.html">Registro</a></li>
+        <li><a href="contacto.html" class="activo">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- formulario del contacto -->
+  <section class="contacto">
+    <h2>Contáctanos</h2>
+    <p>¿Tienes alguna duda o sugerencia? Envíanos un mensaje y te responderemos lo antes posible.</p>
+
+    <form class="form-contacto" action="#" method="post">
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+      <label for="correo">Correo electrónico:</label>
+      <input type="email" id="correo" name="correo" placeholder="Tu correo electrónico" required>
+
+      <label for="mensaje">Mensaje:</label>
+      <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+      <button type="submit" class="btn">Enviar mensaje</button>
+    </form>
+  </section>
+
+  <!-- pie de pagina, por el momento no se mostrara nada -->
+  <footer>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
